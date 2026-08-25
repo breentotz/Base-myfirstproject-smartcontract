@@ -1,3 +1,3 @@
-## BREEN Builder Proof
+## BREEN Proof Test 2
 
-Testing verified GitHub contributions for the BREEN Builder Reputation system on Base.
+Testing rejection of an unmerged GitHub pull request in the BREEN Builder Reputation system.
